@@ -1,0 +1,338 @@
+1.html is a web development programing used to create static website
+example: Youtube,Cricbuzz,KLU ERP
+2.the structure of html program
+  1.html program is a collection of different tags
+  2.every tag must maintain open and close tags
+     Ex:
+     <html>....open tag
+     </html>....this is closed tag
+     -------------------------------------
+     <head>-
+     </head>
+     -------------------------------------
+     3.Structure of html program:
+         <!DOCTYPE>
+         <html>
+         <title>
+         </title>
+         <body>
+         ------------------------------
+         -----------------------------
+         ---------------
+         </body>
+         </html>
+         -------------------------------------
+         various tags used in web development:
+         -------------------------------------
+         1.HEDAING TAGS:
+         <h1> </h1>
+         <h2> </h2>
+         <h3> </h3>
+         <h4> </h4>
+         <h5> </h5>
+         <h6> </h6>
+
+         <h1>Full Stack Development</h1>
+         <h3>sub heading</h3>
+         ---------------------------------------
+         My Name is mami I am From KL UNIVERSITY
+         <p>My Name is mani I am From KL UNIVERSITY</p>
+         exmple)
+         write a HTML program to display an employee table with the following details
+         employee id
+         employee Name
+         employee salary
+         employee image
+         edit employee 
+         delete  -
+
+         //tags requried to solve this questions
+         <table> used to create a table
+         <tr>used to create a table row inside the table
+         <td>used to insert data in table
+         <th> used to insert hedaing data in table
+ <table>......</table>
+  <tr>....</tr>......table row 
+  <th>.....</th>....table heading
+  <td>......</td>.....table data
+  ------------------------------------------------------------------------------------
+  image tags
+  after creating the floder ;please an image into the floder
+  after paste the image into my floder ,kindly check the name of the image 
+  ex)my image name is : image.webp
+  how to display an image on webpage?
+  <img spc="Name of the image along with extension" alt ="not found " , width=50x,height=50px>
+  <img src ="image.webpg " alt="not found" width="50px" height="50px" >
+  https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css
+  ------------------------------------------------------------------------------------
+
+  what is css?
+  CASCADING STYLE SHEETS
+  used to bueautify the html pages 
+  how many way we can apply css to a html document
+  1.in line css
+  2.internal css
+  3.external css and for every type allow various ways to arrange elements in the web pages
+ 
+ 1.css to a tags 
+ 2.css to a id 
+ 3.css to a class
+-------------------------------------------------------------------------
+List:
+
+Abbr stand for Abbrevation tag
+         Syntax:<abbr></abbr>
+         -----------------------------------------------------------------------------------------
+         forms in html:
+         forms used to ceate login and registration pages etc.....
+         <lable> eneter your name</lable>
+         <input type="text">
+         <lable> enter your password</lable>
+         <input type="password">
+----------------------------------------------
+Flex and Grid in css 
+Flex is a css layout used to place the html elements in Flexible 
+position in web page.
+ex)
+place html elements in left and right 
+or html elements on topm of the web page or the bottem of the web page
+properties :
+display :flex;
+Flex.direction :left ; right ;reverse -right and reverse left
+justify context:space arount ;space between ;center
+Flex wrap :np ; wrap. 
+-----------------------------------------------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            gap: 10Px;
+            flex-direction: row-reverse;
+        }
+        .container div{
+            width: 100Px;
+            height: 100Px;
+            background-color: brown;
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="background-color: blue;text-align: center;"> this is example for Flex properties</h1>
+<div class="container">
+    <div> Box1</div>
+<div> Box2</div>
+<div> Box3</div>
+</div>
+    
+</body>
+</html>
+--------------------------------------------------------------
+Grid in css
+Grid is a layout used to arrange html elements in a proper position by usi 
+Grid properties
+1.Grid - template - rows 10;80;10
+2.Grid - template - colom 15;70;15
+3.Grid row 1/2;1/4
+4.Grid colom
+ex)<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            display: grid;
+            grid-template-rows:  10% 80% 10%;;
+            grid-template-columns: 15% 70% 15%;
+            height: 100vh;
+        }
+        .header{
+            grid-row: 1/2;
+            grid-column: 1/4;
+            background-color: rgb(15, 209, 209);
+            text-align: center;
+        }
+        .left menu{
+            grid-column: 1/2;
+            grid-row: 2/3;
+            background-color: rgb(59, 23, 221);
+        }
+        .body{
+            grid-column: 2/3;
+            grid-row: 2/3;
+            background-color: rgb(26, 220, 26);
+        }
+        .right menu{
+            grid-column: 3/4;
+            grid-row: 2/3;
+            background-color:rgb(189, 50, 50);
+        }
+        .footer{
+            grid-column: 1/4;
+            grid-row: 3/4;
+            background-color: rgb(248, 248, 105);
+        }
+    </style>
+</head>
+<body>
+    <div class="parent" >
+        <div class="header" > header</div>
+        <div class="left menu" >left menu</div>
+        <div class="body">body</div>
+        <div class="right menu" > right menu</div>
+        <div class="footer">footer</div>
+    </div>
+</body>
+</html>
+--------------------------------------------------------------
+GIT :
+Globel information Tracker
+
+Git is a distuributed version control system , GitHub is software used to store ,retrieve,process,and exchange information
+1. Dowload and instail in our system
+2. check the  Git version after install 
+to check the version : first open command promt(window +R). in the command promt ,use the command git ------version
+step-3: create a floder with the name Data 
+open that floder with VS code 
+in VS code , open the terminal 
+make sure your terminal must be in the mode or not
+list of command used to transfer the data from local system to floder we have 2 kids of repo are there
+1.local repo
+2.remote repo
+ 
+ list of the commands used in terminal :
+ 1.git init(after using this command a md file is created in local repo ,some time this file may in Hidden mode , kindly unlock that hidden mode to visible the Md file )
+ 2. git config --globel usre.name "username what you have given at the time of Gitlab account creation
+----------------------------------------------------
+ex) for pesduo seletor
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          button :hover{
+            background-color: bisque;
+          }
+          h1 ::first-letter {
+            color: blue;
+            font-size: 4em;
+          }
+
+          
+    </style>
+</head>
+<body>
+    <h1>example for pesduo seletor : </h1>
+<button>click me</button>
+<section> 
+
+</section>
+</body>
+</html>
+-----------------------------------------------------------
+Git Notes:
+in the terminal;
+
+git init
+git config --global user name "GitHub username"
+git config --global user.email "GitHub email"
+git remote add origin remoterepo address
+git add .(it used to add all files at a time)
+git commit -m "user friendly message"
+git push -u origin master or main 
+=========================================
+what is branch in git ?
+branch is a building block .
+How to create a branch?
+git branch nameofthebranch
+ex:git branch mani 
+
+How to switch from one branch to another branch
+command) git checkout branchname 
+
+How to merge two or more branchs
+git merge nameofthebranch
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

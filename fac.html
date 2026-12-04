@@ -1,0 +1,264 @@
+ !DOCTYPE html>
+<html>
+
+<head>
+    <title>Faculty TimeTable</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 0;
+            padding: 10px;
+        }
+
+        h1 {
+            background-color: skyblue;
+            text-align: center;
+            padding: 10px;
+            margin: 0;
+        }
+
+        .selection {
+            border: 2px solid lightgray;
+            padding: 15px;
+            margin-top: 25px;
+        }
+
+        .selection label {
+            color: red;
+            font-size: 18px;
+        }
+
+        select,
+        button {
+            padding: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            color: red;
+            cursor: pointer;
+        }
+
+        h2 {
+            background-color: green;
+            text-align: center;
+            padding: 5px;
+            margin-top: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        th,
+        td {
+            border: 2px solid silver;
+            padding: 12px 8px;
+            text-align: center;
+            font-size: 19px;
+        }
+
+        th {
+            font-weight: bold;
+        }
+
+        td {
+            height: 75px;
+        }
+
+        .subject {
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Faculty TimeTable</h1>
+
+    <div class="selection">
+
+        <label>Select Year</label>
+
+        <select id="year">
+            <option>2026-2027</option>
+            <option>2025-2026</option>
+            <option>2024-2025</option>
+        </select>
+
+        <label>Select Semester</label>
+
+        <select id="semester">
+            <option>Even Sem</option>
+            <option>Odd Sem</option>
+            <option>Tri sem</option>
+        </select>
+
+        <button onclick="searchTimeTable()">Search</button>
+        <button onclick="resetPage()">Reset</button>
+
+        <hr>
+
+        <h2>Academic TimeTable</h2>
+
+        <table>
+
+            <tr>
+                <th>Day</th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>5</th>
+                <th>6</th>
+                <th>7</th>
+                <th>8</th>
+                <th>9</th>
+                <th>10</th>
+            </tr>
+
+            <!-- Monday -->
+            <tr>
+                <th>Mon</th>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    25CS1204E-L - S15 MA
+                    <br>RoomNo-C009
+                </td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <!-- Tuesday -->
+            <tr>
+                <th>Tue</th>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    25CS1204E-L - S15 MA
+                    <br>RoomNo-C009
+                </td>
+                <td class="subject">
+                    25CS1204E-L - S15 MA
+                    <br>RoomNo-C009
+                </td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <!-- Wednesday -->
+            <tr>
+                <th>Wed</th>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    25CS1204E-L-S15 MA 
+                    <br>RoomNo-C108
+                </td>
+            
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <!-- Thursday -->
+            <tr>
+                <th>Thu</th>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    25CS1204E-P - S15 A
+                    <br>RoomNo-F607
+                </td>
+                <td class="subject">
+                    25CS1204E-P - S15 A
+                    <br>RoomNo-F607
+                </td>
+                <td>-</td>
+            </tr>
+
+            <!-- Friday -->
+            <tr>
+                <th>Fri</th>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    25CS1204E-P - S15 A
+                    <br>RoomNo-F406
+                </td>
+                <td class="subject">
+                    25CS1204E-P - S15 A
+                    <br>RoomNo-F406
+                </td>
+            </tr>
+
+            <!-- Saturday -->
+            <tr>
+                <th>Sat</th>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td class="subject">
+                    25CS1204E-P - S15 A
+                    <br>RoomNo-F107
+                </td>
+                <td class="subject">
+                    25CS1204E-P - S15 A
+                    <br>RoomNo-F107
+                </td>
+                <td>-</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <script>
+        function searchTimeTable() {
+            let year = document.getElementById("year").value;
+            let semester = document.getElementById("semester").value;
+
+            alert("Selected: " + year + " | " + semester);
+        }
+
+        function resetPage() {
+            document.getElementById("year").selectedIndex = 0;
+            document.getElementById("semester").selectedIndex = 0;
+        }
+    </script>
+
+</body>
+
+</html>
